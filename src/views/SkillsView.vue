@@ -25,8 +25,11 @@ const toggleSkill = (skill) => {
 </script>
 
 <template>
-  <div class="flex flex-col justify-center items-center mb-12 pt-48">
-    <h1 class="text-6xl max-sm:text-5xl font-extralight tracking-in-expand">Compétences</h1>
+  <div class="flex flex-col justify-center items-center mb-12 pt-48 mx-96">
+    <h1 class="text-6xl mb-12 max-sm:text-5xl font-extralight tracking-in-expand">Compétences</h1>
+    <p>J'ai effectué ma troisième année au BUT informatique en alternance chez Divy. Durant cette année, j’ai eu l’occasion de travailler sur des projets variés dans mon entreprise d'accueil mais aussi à l'IUT au travers des SAE.
+Ces missions m’ont permis de consolider mes compétences acquises en BUT, mais aussi de développer de nouvelles pratiques, en particulier en gestion de projet et en relation client.
+Je présente ici mon bilan personnel, organisé autour des compétences du référentiel BUT Informatique.</p>
   </div>
 
   <div class="competencesDiv">
@@ -39,46 +42,49 @@ const toggleSkill = (skill) => {
         <h2><span style="font-weight: 700">Réaliser</span> un développement d'application</h2>
       </div>
       <div :style="{ '--color': colorDevIn }" class="chevron" v-if="selectedSkill === 'dev'">
-        <p>Je suis capable de réaliser un programme pour résoudre un problème donné.</p>
-        <p>Pour cela je maîtrise différents langages :</p>
+        <p>Je suis capable de développer et maintenir des applications adaptées aux besoins des utilisateurs</p>
+
+        <p><span class="font-bold">Alternance chez Divy</span></p>
+        <p>J’ai développé et maintenu plusieurs applications professionnelles adaptées aux besoins des clients.</p>
         <ul>
-          <li><span class="font-medium">Programmation logicielle</span> : Java, C et Python</li>
-          <li>
-            <span class="font-medium">Programmation Web</span> : HTML/CSS, PHP, Javascript, Tailwind
-          </li>
-          <li><span class="font-medium">Bases de données</span> : SQL, PL/SQL</li>
+          <li><span class="font-medium">- Développement sur trois supports</span> : CRM Divalto Weavy (web, extranet, mobile).</li>
+          <li><span class="font-medium">- Personnalisation d’applications complexes</span> pour répondre aux besoins spécifiques.</li>
+          <li><span class="font-medium">- Correction de bugs et maintenance</span> en production.</li>
         </ul>
+        <br></br>
+        <div class="flex flex-col justify-center items-center">
+          <img class="h-96 max-sm:h-48" src="../assets/images/ExtranetAT.png" />
+          <p>Csréation d’un extranet pour permettre aux clients de suivre leurs tickets d’assistance.</p>
+        </div>
+        <br></br>
+
+        <p><span class="font-semibold">Projets à l'IUT</span></p>
         <p>
-          Je peux aussi utiliser différents types de programmation comme l’itératif, le récursif ou
-          encore la programmation orientée objet. Je suis également en mesure de choisir une
-          structure de données adaptée, documenter le code et le tester.
+          En parallèle, j’ai travaillé sur un ERP pédagogique. Au premier semestre, nous avons conçu et développé
+          un ERP complet, puis au second semestre nous avons repris et amélioré l’ERP d’une autre classe.
         </p>
+        <ul>
+          <li>- Choix d’une structure de données adaptée pour stocker tickets et documents.</li>
+          <li>- Amélioration de l’application après phase de recette.</li>
+          <li>- Évolution et maintien en conditions opérationnelles.</li>
+        </ul>
+        <br></br>
+
+        <p><span class="font-semibold">Projets personnels</span></p>
         <div class="flex flex-row max-sm:flex-col justify-center items-center">
           <p>
-            Projet personnel : Jeu de type “clicker” réalisé en Java avec les connaissances acquises
-            durant ma première année au BUT informatique.
+            J’ai développé un jeu de type “clicker” en Java durant ma première année de BUT, ce qui m’a permis
+            de mettre en pratique mes connaissances en programmation orientée objet.
           </p>
           <img class="h-96 max-sm:h-48" src="../assets/images/EcoClicker.png" />
         </div>
-        <p>
-          Durant mon stage de 2ème année au BUT, j'ai réalisé un extranet afin que les clients
-          puissent créer des demandes d'assistance (ticket) et avoir un suivi de ces demandes. Pour
-          ce faire, j'ai dû apprendre le Framework et les langages de l'éditeur, j'ai également
-          appris le Typescript. J'ai donc mobilisé plusieurs compétences :
-        </p>
-        <ul class="list-disc">
-          <li>
-            le choix d'une structure de données adapatée pour stocker les tickets, les suivis des
-            tickets et les documents associés.
-          </li>
-          <li>
-            L'élaboration d'une l'application et son amélioration à la suite d'une phase de recette.
-          </li>
-          <li>
-            Je suis également capable de faire évoluer une application déjà existante, l'adapter aux
-            besoins et de la maintenir en conditions opérationnelles.
-          </li>
+        
+        <p><span class="font-semibold">Axes à renforcer</span></p>
+        <ul>
+          <li>Approfondir mes compétences ERP, car je n'ai pas eu l'occasion de beaucoup développer sur cet outil chez Divy.</li>
         </ul>
+        <br></br>
+
       </div>
       <div :style="{ '--color': colorDev }" class="chevron h-6"></div>
     </div>
@@ -92,18 +98,21 @@ const toggleSkill = (skill) => {
         <h2><span style="font-weight: 700">Optimiser</span> des applications informatiques</h2>
       </div>
       <div :style="{ '--color': colorOptIn }" class="chevron h-auto" v-if="selectedSkill === 'opt'">
-        <p>Je suis capable d’analyser un problème, de le découper en plusieurs tâches.</p>
+        <p>Je suis capable d’analyser un problème,et d'améliorer des programmes en fonction de critères spécifiques.</p>
+
+        <p><span class="font-bold">Alternance chez Divy</span></p>
         <p>
-          Je peux utiliser des techniques algorithmiques adaptées, anticiper les résultats d’un
-          algorithme donné (temps d’exécution, occupation mémoire) et les optimiser.
+          Au cours de mon alternance, j’ai été amené à analyser et améliorer des programmes existants. L’application sur laquelle je travaillais reposait sur un système de surcharge des fichiers, ce qui m’a conduit à relire et adapter du code déjà développé pour en optimiser certaines parties. J’ai également amélioré plusieurs requêtes SQL afin de réduire les temps de traitement et d’attente.
         </p>
-        <p>
-          Je suis également en mesure d’analyser un algorithme déjà existant et de comprendre ses
-          enjeux et son impact.
+        <p><span class="font-medium">Exemple :</span>correction d’un script de lecture des articles avec une douchette, qui prenait trop de temps à scanner et enregistrer les articles.
         </p>
+        <br></br>
+
+
+
+        <p><span class="font-semibold">Projets à l'IUT</span></p>
         <p>
-          Je peux utiliser et formaliser des outils mathématiques pour l’informatique telle que les
-          graphes.
+          À l’IUT, j’ai appris à utiliser et formaliser des outils mathématiques appliqués à l’informatique, comme les graphes. Par exemple, j’ai développé une application d’aide à la décision en optimisant les algorithmes utilisés, notamment l’algorithme de Dijkstra.
         </p>
         <div class="flex flex-col justify-center items-center">
           <img class="h-96 max-sm:h-48" src="../assets/images/SaeGraphe.png" />
@@ -112,15 +121,85 @@ const toggleSkill = (skill) => {
             informatique
           </p>
         </div>
-        <p>
-          Mon stage m'a également permis d'améliorer ma compréhension de programmes existants et
-          l'adaptation de ceux-ci. L'application repose sur un système de "surcharge" ou de
-          "spécialisation". L'application par défaut s'appelle le standard et, en plus d'ajout de
-          fichier, j'ai spécialisé des fichiers existants pour les adapter aux besoins du projet.
-        </p>
+        <br></br>
+
+
+        <p><span class="font-semibold">Projets personnels</span></p>
+        <div class="flex flex-row max-sm:flex-col justify-center items-center">
+          <p>
+            En dehors de l'IUT, j'ai pu retravailler certains projets, en améliorant la structure des mes classes et en optimisant les algorithmes. Ces exercices m'ont permis de progresser dans ma capacité à anticiper la complexité d'un algorithme.
+          </p>
+        </div>
+        
+        <p><span class="font-semibold">Axes à renforcer</span></p>
+        <ul>
+          <li>Je souhaite renforcer mes compétences en optimisation sur des projets de grande envergure, où la gestion des ressources est critique.</li>
+        </ul>
+        <br></br>
+
       </div>
       <div :style="{ '--color': colorOpt }" class="chevron h-6"></div>
     </div>
+
+    <div
+      class="skillDiv"
+      :class="{ animGrand: selectedSkill != 'equ' }"
+      @click="toggleSkill('equ')"
+    >
+      <div :style="{ '--color': colorEqu }" class="chevron h-24">
+        <h2><span style="font-weight: 700">Collaborer</span> dans une équipe informatique</h2>
+      </div>
+      <div :style="{ '--color': colorEquIn }" class="chevron h-auto" v-if="selectedSkill === 'equ'">
+        <p>Je suis capable de manager une équipe et communiquer avec ses membres.</p>
+
+        <p><span class="font-bold">Alternance chez Divy</span></p>
+        <p>
+          La collaboration a été essentielle tout au long de mon alternance. J’ai été amené à interagir
+          directement avec les clients, notamment lors de réunions sur site pour analyser leurs besoins, mais
+          également en répondant aux tickets d’assistance. Au sein de l’entreprise, j’ai travaillé avec des noninformaticiens, tels que le service commercial et le support, pour développer et améliorer le CRM interne
+          (extranet AT, CRM interne, …). J’ai également collaboré avec d’autres développeurs et le chef de projet
+          pour analyser la faisabilité de projets mêlant ERP et CRM, installer et former les collègues à GIT et suivre
+          les évolutions techniques. De plus, j’ai participé aux journées d’entreprise et moments conviviaux
+          renforçant la cohésion d’équipe, ce climat positif m’a aidé à mieux collaborer et à m’intégrer. Ces
+          expériences m’ont permis de mieux anticiper les besoins et de communiquer efficacement avec
+          différents acteurs.
+        </p>
+        <br></br>
+
+        
+        <p><span class="font-semibold">Projets à l'IUT</span></p>
+        <p>
+          J'ai participé à deux projets importants : un casino en ligne et un ERP pédagogique. Ces projets ont été réalisé en méthode AGILE et avec un gros effectif (18 développeurs pour l'ERP). Nous avons utilisé différents outils de gestion de projet (GIT, Trello, ...)
+        </p>
+        <div class="flex flex-col justify-center items-center">
+          <img class="h-96 max-sm:h-48" src="../assets/images/Crazyno.png" />
+          <p class="text-center">
+            Page d’accueil d'un casino en ligne. Il a été développé en équipe en méthode AGILE
+            durant la deuxième année de mon BUT informatique. C'est un des plus gros projets que
+            j'ai réalisés, il fallait réfléchir au sujet, le prévoir et conceptualiser l'application
+            et sa base de données. Nous devions ensuite collaborer au sein de l'équipe, se répartir
+            les différentes tâches et faire face aux difficultés rencontrées.
+          </p>
+          <br></br>
+
+          <img class="h-96 max-sm:h-48" src="../assets/images/ERPpedagogique.png" />
+          <p class="text-center">
+            Page de calcul de semestre de l'ERP. Développé durant la troisième année de mon BUT. Il a fallu organiser une grosse équipe et gérer l'ensemble du projet sur un semestre. Nous avons ensuite récupéré le projet d'une autre classe pour l'améliorer.
+          </p>
+        </div>
+        <br></br>
+        
+        <p><span class="font-semibold">Axes à renforcer</span></p>
+        <ul>
+          <li>Je souhaite continuer à améliorer mes compétences de gestion de projet en général.</li>
+        </ul>
+        <br></br>
+
+      </div>
+      <div :style="{ '--color': colorEqu }" class="chevron h-6"></div>
+    </div>
+
+    <br></br>
 
     <div
       class="skillDiv"
@@ -138,14 +217,18 @@ const toggleSkill = (skill) => {
           services et des réseaux. Je peux également optimiser le service informatique d’une
           organisation.
         </p>
+
+        <p><span class="font-bold">Alternance chez Divy</span></p>
         <p>
-          Je peux identifier les composants d’un système numérique, et configurer un système
-          d’exploitation et des outils pour développer. (Windows, Linux, Vmware)
+          Pendant mon alternance, , j’ai participé à la création d’API permettant la communication entre ERP et CRM, ainsi qu’avec les API des clients. J’ai également géré les imports et exports de données ainsi que l’interfaçage entre les différents systèmes (mappage des données).
         </p>
+        <p><span class="font-medium">Exemple :</span> API de récupération des factures présentent sur l'ERP, API permettant l'intégration des commandes d'un client dans l'ERP. </p>
+        <br></br>
+
+        
+        <p><span class="font-semibold">Projets à l'IUT</span></p>
         <p>
-          La conception d’application communicante et la sécurisation des services et données d’un
-          système font également partie de mes compétences. En effet, je connais des techniques de
-          cryptage et de hachage pour masquer des données.
+          À l’IUT, j’ai développé plusieurs API, notamment dans le cadre de l’ERP pédagogique conçu cette année. La conception d’applications communicantes et la sécurisation des services et données font également partie de mes compétences. J’ai appris et appliqué différentes techniques de chiffrement et de hachage pour protéger les informations sensibles. Nous avons aussi utilisé des outils comme Ansible et Docker pour automatiser et déployer certains services.
         </p>
         <div class="flex flex-row max-sm:flex-col justify-center items-center">
           <img class="h-96 max-sm:h-48" src="../assets/images/SAEIntroSysteme.png" />
@@ -154,12 +237,16 @@ const toggleSkill = (skill) => {
             développement.
           </p>
         </div>
-        <p>
-          Durant mon stage j’ai également amélioré une infrastructure existante, en effet, il y
-          avait déjà quelques choses de commencé, je l'ai donc analysé, amélioré et adapté aux
-          besoins du projet. J'ai également amélioré la sécurité en empêchant l'accès aux pages à
-          certains types d'utilisateurs.
-        </p>
+        <br></br>
+        
+        <p><span class="font-semibold">Axes à renforcer</span></p>
+        <ul>
+          <li>Je souhaite approfondir mes compétences en administration réseau et en
+          conteneurisation. Nous avons appris à utiliser Docker et Ansible cette année, mais il me
+          reste encore beaucoup à découvrir pour maîtriser pleinement ces outils.</li>
+        </ul>
+        <br></br>
+
       </div>
       <div :style="{ '--color': colorAdm }" class="chevron h-6"></div>
     </div>
@@ -173,24 +260,33 @@ const toggleSkill = (skill) => {
         <h2><span style="font-weight: 700">Gérer</span> des données de l'information</h2>
       </div>
       <div :style="{ '--color': colorGerIn }" class="chevron h-auto" v-if="selectedSkill === 'ger'">
-        <p>Je suis capable de gérer et d'exploiter des données.</p>
-        <p>Je maîtrise le SQL, le PL/SQL et No SQL.</p>
+        <p>Je suis capable de gérer, d'exploiter et d'optimiser une base de données.</p>
+
+        <p><span class="font-bold">Alternance chez Divy</span></p>
         <p>
-          Je suis en mesure de concevoir une base de données à partir d'un cahier des charges et de
-          communiquer avec cette base à travers une application. (Java ODBC, PHP, Symfony)
+          Cette année, j’ai pu travailler sur l’optimisation et l’interaction avec des bases de données, en créant
+          des index, des tables, des champs et en réalisant et optimisant des requêtes SQL complexes. J’ai
+          également développé des fonctionnalités de reporting et de statistiques, exploitant
+          les données pour aider à la prise de décision.
         </p>
+        <br></br>
+
+        <p><span class="font-semibold">Projets à l'IUT</span></p>
         <p>
-          Je peux également assurer la sécurité des données et les organiser pour les présenter
-          (Power BI).
+          À l’IUT, j’ai travaillé sur plusieurs projets intégrant des bases de données. L’un d’entre eux consistait à développer une application web collaborative en Symfony. Nous avons conçu le modèle de données, écrit des requêtes SQL complexes et mis en place des fonctionnalités d’administration. J’ai également utilisé Power BI pour représenter et analyser les données.
         </p>
         <div class="flex flex-col justify-center items-center">
           <img class="h-96 max-sm:h-48" src="../assets/images/Crazymarket.png" />
           <p>Site web de gestion de liste de courses collaboratives réalisé en Symfony</p>
         </div>
-        <p>
-          En entreprise, j'ai conçu la structure de la base de données en fonction du cachier des
-          charges et des attentes du client.
-        </p>
+        <br></br>
+        
+        <p><span class="font-semibold">Axes à renforcer</span></p>
+        <ul>
+          <li>Je n'ai pas eu l'occasion de travailler sur la sécurisation des données, j'aimerais approfondir ce point.</li>
+        </ul>
+        <br></br>
+
       </div>
       <div :style="{ '--color': colorGer }" class="chevron h-6"></div>
     </div>
@@ -204,26 +300,33 @@ const toggleSkill = (skill) => {
         <h2><span style="font-weight: 700">Conduire</span> un projet</h2>
       </div>
       <div :style="{ '--color': colorProIn }" class="chevron h-auto" v-if="selectedSkill === 'pro'">
-        <p>Je suis capable d’appréhender les besoins du client et des utilisateurs.</p>
+        <p>Je suis capable de planifier, organiser et suivre un projet tout en assurant la communication au sein de l’équipe et avec les parties prenantes.</p>
+        <p><span class="font-bold">Alternance chez Divy</span></p>
         <p>
-          Je peux également planifier le projet (Découpage et répartition des tâches) et élaborer
-          les processus à mettre en oeuvre.
+          La conduite de projet a constitué un aspect central de mon alternance. Chaque semaine, je
+          participais aux réunions d’équipe pour faire le point sur l’avancement des projets et planifier les actions
+          à venir. J’ai utilisé différents outils pour assurer le suivi et m’apprendre à prioriser les tâches, comme
+          Trello, Flexio, Teams et notre ERP interne. Les réunions de suivi avec les clients m’ont également permis
+          d’améliorer ma capacité à gérer un projet en conditions réelles et rédiger des comptes rendus. J’ai aussi
+          eu l’occasion de participer à l’entièreté du cycle de vie d’un projet, de l’analyse de faisabilité à
+          l’assistance après la mise en production. 
         </p>
+        <br></br>
+
+        <p><span class="font-semibold">Projets à l'IUT</span></p>
         <p>
-          Je suis en mesure de gérer une équipe (suivi et contrôle afin que le projet reste aligné
-          avec ses objectifs) et de communiquer efficacement avec les différents acteurs du projet.
+          À l’IUT, j'ai dirigé et contribuer à plusieurs projets, dont le développement d’un casino en ligne et d'un ERP pédagogique (SAE de seconde et troisième année). Nous avons rédigé le cahier des charges, analysé les risques, réparti les tâches et suivi l’avancement du projet. Ces projets m’ont permis d’appliquer différentes méthodes de gestion (cascade, Agile).
         </p>
-        <p>
-          De plus, je suis capable de mesurer et de gérer les risques liés au projet (identifier les
-          risques potentiels et prendre des mesures pour les minimiser).
-        </p>
-        <p>Enfin, je sais évaluer les performances et mettre en oeuvre le suivi du projet.</p>
+        <div class="flex flex-col justify-center items-center">
+          <img class="h-96 max-sm:h-48" src="../assets/images/ERPpedagogique.png" />
+          <p>SAE de troisième année : ERP pédagogique</p>
+        </div>
         <div class="flex flex-row justify-center items-center">
           <div class="flex flex-col items-center">
             <img class="h-96 max-sm:h-48 m-4" src="../assets/images/SaePoster.png" />
             <p class="text-justify">
               Poster réalisé en équipe, il fallait creer un poster attirant l'attention, rapide à
-              lire mais complet et argéable à la lecture.
+              lire mais complet et agréable à la lecture.
             </p>
           </div>
           <div class="flex flex-col items-center">
@@ -232,54 +335,37 @@ const toggleSkill = (skill) => {
           </div>
         </div>
         <p>
-          Nous avons également développé une application d'aide à la décision en rédigeant le cahier
+          J'ai également développé une application d'aide à la décision en rédigeant le cahier
           des charges et en analysant les risques potentiels. Il fallait également gérer l'équipe et
           suivre l'avancement du projet.
         </p>
+
+        <br></br>
+        
+        <p><span class="font-semibold">Axes à renforcer</span></p>
+        <ul>
+          <li>Je souhaite améliorer mes compétences en gestion des risques sur des projets complexes.</li>
+        </ul>
+        <br></br>
+        
+        
+        
       </div>
       <div :style="{ '--color': colorPro }" class="chevron h-6"></div>
     </div>
 
-    <div
-      class="skillDiv"
-      :class="{ animGrand: selectedSkill != 'equ' }"
-      @click="toggleSkill('equ')"
-    >
-      <div :style="{ '--color': colorEqu }" class="chevron h-24">
-        <h2><span style="font-weight: 700">Collaborer</span> dans une équipe informatique</h2>
-      </div>
-      <div :style="{ '--color': colorEquIn }" class="chevron h-auto" v-if="selectedSkill === 'equ'">
-        <p>Je suis capable de manager une équipe et communiquer avec ses membres.</p>
-        <p>
-          Je sais appliquer différentes méthodes de développement : méthodes en cascade V, W, AGILE
-        </p>
-        <p>
-          Maîtrise des logiciels GIT et Trello pour organiser mon travail et le travail en équipe
-        </p>
-        <p>
-          En situation professionnelle, j'ai pu lancer un nouveau projet, communiquer avec l'équipe
-          pour réaliser au mieux ce qui m'était demandé et faire des réunions régulièrement pour
-          suivre l'avancée du projet et l'orienter selon les attentes du client (Trello, Teams).
-        </p>
-        <div class="flex flex-col justify-center items-center">
-          <img class="h-96 max-sm:h-48" src="../assets/images/Crazyno.png" />
-          <p class="text-center">
-            Page d’accueil d’un casino en ligne. Il a été développé en équipe en méthode AGILE
-            durant la deuxième année de mon BUT informatique. C'est un des plus gros projets que
-            j'ai réalisés, il fallait réfléchir au sujet, le prévoir et conceptualiser l'application
-            et sa base de données. Nous devions ensuite collaborer au sein de l'équipe, se répartir
-            les différentes tâches et faire face aux difficultés rencontrées.
-          </p>
-          <a
-            class="bg-gradient-to-b from-amber-400 to-amber-200 rounded-full p-4 hover:from-amber-500 hover:to-amber-300"
-            href="https://crazyno.games"
-            >Accéder au Crazyno</a
-          >
-        </div>
-      </div>
-      <div :style="{ '--color': colorEqu }" class="chevron h-6"></div>
-    </div>
+    
+
+    
   </div>
+
+  <div class="flex flex-col justify-center items-center mb-8">
+    <p class="text-center">
+      Voici la répartition mensuelle des missions par catégorie que j'ai effectué cette année chez Divy.
+            </p>
+    <img class="h-96 max-sm:h-48" src="../assets/images/graphiqueRepartition.png" />
+  </div>
+          
 </template>
 
 <style scoped>
